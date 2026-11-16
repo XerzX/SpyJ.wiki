@@ -46,7 +46,7 @@ Designed and implemented the automated **test suite** using JUnit 5 and Mockito.
 
 ---
 
-## Documentation
+## Code Documentation
 
 - [Event Capture and Data Logging](Event-Capture-and-Data-Logging)
 - [Data Formatting and Export](Data-Formatting-and-Export)
