@@ -23,7 +23,7 @@ At session end, SpyJ exports a **timestamped JSON file** (with full event detail
 
 | Name | Student ID | Role |
 |------|------------|------|
-| Mykel Dedier | 816042057 | Event Capture & Data Logging |
+| Mykel Dedier | 816042057 | Extension Entry Point, Event Capture & Data Logging |
 | Caitlyn Maharaj | 816039787 | Data Formatting & Export |
 | Aidan Ramnarine | | Unit Testing & Quality Assurance |
 
@@ -53,6 +53,6 @@ Designed and implemented the automated **test suite** using JUnit 5 and Mockito.
 
 ## Contributions
 
-- Mykel Dedier — Event Capture & Data Logging
+- Mykel Dedier — Extension Entry Point, Event Capture & Data Logging
 - Caitlyn Maharaj — Data Formatting and Export
 - Aidan Ramnarine — Unit Testing & Quality Assurance
