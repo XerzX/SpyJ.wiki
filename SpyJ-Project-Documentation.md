@@ -53,4 +53,6 @@ Designed and implemented the automated **test suite** using JUnit 5 and Mockito.
 
 ## Contributions
 
-- Caitlyn Maharaj — Data Formatting and Export.
+- Mykel Dedier — Event Capture & Data Logging
+- Caitlyn Maharaj — Data Formatting and Export
+- Aidan Ramnarine — Unit Testing & Quality Assurance
