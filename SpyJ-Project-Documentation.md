@@ -1,8 +1,7 @@
-SpyJ is a BlueJ extension for collecting, formatting, and analysing
-telemetry data from coding sessions.
-
 ## Introduction
 
+SpyJ is a BlueJ extension for collecting, formatting, and analysing
+telemetry data from coding sessions.
 
 ### Project Purpose
 
