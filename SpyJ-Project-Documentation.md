@@ -3,6 +3,8 @@
 SpyJ is a BlueJ extension for collecting, formatting, and analysing
 telemetry data from coding sessions.
 
+---
+
 ### Project Purpose
 
 SpyJ is a BlueJ IDE extension built to passively collect and report on student coding behaviour. Without interrupting the student's workflow, SpyJ silently observes each session — capturing project and class lifecycle events, editor typing patterns, compilation attempts, and program executions — then produces a structured JSON export and a human-readable PDF report the moment BlueJ closes. The goal is to give insight into *how* students write code, not just *what* they produce: how often they compile, how they recover from errors, how long they spend typing versus idling.
