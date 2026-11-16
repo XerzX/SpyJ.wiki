@@ -1,5 +1,3 @@
-# SpyJ Project Documentation
-
 SpyJ is a BlueJ extension for collecting, formatting, and analysing
 telemetry data from coding sessions.
 
