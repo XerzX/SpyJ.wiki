@@ -113,6 +113,7 @@ The docs are generated at:
 ```
 target/reports/apidocs/index.html
 ```
+> **Note:** The JavaDocs for this project is also hosted on the following github page: https://xerzx.github.io/SpyJ/
 
 To open them directly from the terminal:
 
