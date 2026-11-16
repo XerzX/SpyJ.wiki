@@ -50,7 +50,7 @@ Designed and implemented the automated **test suite** using JUnit 5 and Mockito.
 
 - [Event Capture and Data Logging](Event-Capture-and-Data-Logging)
 - [Data Formatting and Export](Data-Formatting-and-Export)
-- [Project README](https://github.com/XerzX/SpyJ/blob/main/README.md)
+- [Project README (Combined Doc)](https://github.com/XerzX/SpyJ/blob/main/README.md)
 
 ## Contributions
 
